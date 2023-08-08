@@ -1,1 +1,1 @@
-Welcome to the simple-web-snowflake-proxy wiki!
+❄️ Help censored users bypass their restrictions put by their ISP/Governments.
